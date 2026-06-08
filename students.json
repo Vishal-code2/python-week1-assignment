@@ -1,0 +1,16 @@
+[
+    {
+        "student_id": "101",
+        "name": "Vishal",
+        "age": 21,
+        "course": "CSE",
+        "marks": 99.0
+    },
+    {
+        "student_id": "102",
+        "name": "Riya",
+        "age": 21,
+        "course": "CSE",
+        "marks": 98.0
+    }
+]
